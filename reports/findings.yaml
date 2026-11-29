@@ -33,7 +33,7 @@ tracking:
   experiment_name: ATM_Cash_Demand_Prediction
   best_run_id: 6967c355c0f34dd79917d07a9f14eae9
   registered_model_name: atm_cash_demand_model
-  champion_version: 2
+  champion_version: 1
 monitoring:
   psi:
     nearby_shops: 0.0768946985090261
@@ -50,4 +50,15 @@ monitoring:
   worst_served_group: Highway
   mae_v1_on_check: 390.90510596836384
   mae_v2_on_check: 84.42343284251804
-  decision: promote_v2
+  decision: retain_v1
+  v2_mae_by_group:
+    Highway: 188.47841826083368
+    Market: 52.5573533526248
+    Residential: 59.465025250045
+  holdout_predictions_file: predictions/holdout_predictions.csv
+  holdout_predictions_rows: 250
+  holdout_predictions_model_version: 2
+  holdout_predictions_match_champion: false
+  holdout_mae: null
+  holdout_mae_status: 'Unavailable: holdout target labels are not provided'
+  comparison_status: inconclusive_due_to_unverified_v1_training_data_lineage_and_target_scale
