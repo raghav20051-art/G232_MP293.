@@ -33,21 +33,21 @@ tracking:
   experiment_name: ATM_Cash_Demand_Prediction
   best_run_id: 6967c355c0f34dd79917d07a9f14eae9
   registered_model_name: atm_cash_demand_model
-  champion_version: 1
+  champion_version: 2
 monitoring:
   psi:
-    nearby_shops: null
-    days_to_salary: null
-    footfall_index: null
-    distance_to_market_km: null
-    avg_ticket_rs: null
-    other_atms_1km: null
-  most_drifted_feature: null
+    nearby_shops: 0.0768946985090261
+    days_to_salary: 0.0741849763941115
+    footfall_index: 0.03717636124324523
+    distance_to_market_km: 0.04023279269192561
+    avg_ticket_rs: 0.039112265358488926
+    other_atms_1km: 3.6286114478964606
+  most_drifted_feature: other_atms_1km
   mae_by_group:
-    Market: null
-    Residential: null
-    Highway: null
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    Highway: 408.60955250015763
+    Market: 275.9038414616809
+    Residential: 316.99901611264795
+  worst_served_group: Highway
+  mae_v1_on_check: 390.90510596836384
+  mae_v2_on_check: 84.42343284251804
+  decision: promote_v2
